@@ -1,0 +1,22 @@
+video_id,t_sec,kind,raw_text,numbers,confidence,cell_confidences
+data_padel-sample-videos_padel-sample-video-198,118.0,pending,1 | 30 | 0 | 30,,0.984,1.000 0.984 1.000 0.984
+data_padel-sample-videos_padel-sample-video-198,119.0,pending,1 | 30 | 0 | 30,,0.984,1.000 0.992 1.000 0.984
+data_padel-sample-videos_padel-sample-video-198,183.0,pending,1 | AD | 0 | 40,,0.988,1.000 0.988 1.000 0.988
+data_padel-sample-videos_padel-sample-video-198,184.0,pending,1 | 30 | 0 | 40,,0.969,1.000 0.969 0.984 0.973
+data_padel-sample-videos_padel-sample-video-198,185.0,pending,1 | 0 | 1 | 0,,0.984,1.000 0.984 1.000 0.984
+data_padel-sample-videos_padel-sample-video-198,186.0,pending,1 | 0 | 1 | 15,,0.98,1.000 0.992 1.000 0.980
+data_padel-sample-videos_padel-sample-video-198,422.0,pending,2 | AD | 1 | 40,,0.977,1.000 0.977 1.000 1.000
+data_padel-sample-videos_padel-sample-video-198,609.0,confirmed_set_reset_review,0 | 0 | 0 | 0,0 0 0 0,1.0,1.000 1.000 1.000 1.000
+data_padel-sample-videos_padel-sample-video-198,997.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-198,998.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-198,999.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-198,1000.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-198,1001.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-198,1002.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-198,1003.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-198,1004.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-198,1005.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-198,1006.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-198,1007.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-198,1008.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-198,607.0,event_set_reset_review,,0 0 0 0,,

@@ -1,0 +1,24 @@
+# Source videos are 10.6 GB in total and exceed ordinary GitHub file limits.
+*.mp4
+
+# Local environments and generated Python files.
+.venv/
+.venv-1/
+__pycache__/
+*.py[cod]
+
+# Diagnostic images and intermediate runs; final CSVs remain tracked.
+*.jpg
+*.png
+debug_t1_cells/
+ocr_test_results/
+previews/
+previews_all_12/
+scores/
+scores_all_12/
+scores_template_012/
+clean_generic_check/
+clean_padel_012/
+clean_template_012/
+validation_*/
+tmp*/

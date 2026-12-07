@@ -1,0 +1,8 @@
+video_id,t_sec,kind,raw_text,numbers,confidence,cell_confidences
+data_padel-sample-videos_padel-sample-video-014,135.0,uncertain,0 | 40 | 1 | ?,,0.0,1.000 1.000 1.000 0.000
+data_padel-sample-videos_padel-sample-video-014,787.0,pending,4 | 40 | 2 | 15,,0.983,0.983 0.987 1.000 1.000
+data_padel-sample-videos_padel-sample-video-014,821.0,pending,5 | 15 | 2 | 0,,0.996,1.000 0.996 1.000 1.000
+data_padel-sample-videos_padel-sample-video-014,822.0,pending,5 | 15 | 2 | 0,,0.996,1.000 0.996 1.000 1.000
+data_padel-sample-videos_padel-sample-video-014,837.0,pending,5 | 15 | 2 | 30,,1.0,1.000 1.000 1.000 1.000
+data_padel-sample-videos_padel-sample-video-014,788.0,event_multi_point,,4 40 2 30,,
+data_padel-sample-videos_padel-sample-video-014,838.0,event_point_decrease,,5 0 2 30,,

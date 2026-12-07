@@ -1,0 +1,13 @@
+video_id,samples,readable_samples,readable_pct,confirmed_changes,flagged_changes,review_rows,final_games_a,final_points_a,final_games_b,final_points_b,previous_set_a,previous_set_b
+data_padel-sample-videos_padel-sample-video-012,481,469,97.5,30,4,17,3,0,7,0,,
+data_padel-sample-videos_padel-sample-video-013,1147,1131,98.6,52,3,19,7,0,2,0,,
+data_padel-sample-videos_padel-sample-video-014,943,938,99.5,38,2,7,5,0,3,0,,
+data_padel-sample-videos_padel-sample-video-015,1465,1450,99.0,61,2,17,4,0,7,0,,
+data_padel-sample-videos_padel-sample-video-188,1099,1046,95.2,57,14,69,5,0,3,0,,
+data_padel-sample-videos_padel-sample-video-189,895,817,91.3,40,2,80,2,0,6,0,1,6
+data_padel-sample-videos_padel-sample-video-191 (1),997,911,91.4,41,0,86,8,0,0,0,,
+data_padel-sample-videos_padel-sample-video-191,997,911,91.4,41,0,86,8,0,0,0,,
+data_padel-sample-videos_padel-sample-video-192,1135,1119,98.6,60,16,32,4,5,4,4,,
+data_padel-sample-videos_padel-sample-video-193,637,613,96.2,32,4,30,2,40,5,30,,
+data_padel-sample-videos_padel-sample-video-198,1009,990,98.1,52,1,21,4,0,0,0,4,1
+data_padel-sample-videos_padel-sample-video-199,1159,1151,99.3,59,5,16,1,0,4,0,0,4

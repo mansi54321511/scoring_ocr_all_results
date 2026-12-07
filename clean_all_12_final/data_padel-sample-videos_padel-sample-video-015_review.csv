@@ -1,0 +1,18 @@
+video_id,t_sec,kind,raw_text,numbers,confidence,cell_confidences
+data_padel-sample-videos_padel-sample-video-015,63.0,pending,0 | 15 | 0 | 30,,1.0,1.000 1.000 1.000 1.000
+data_padel-sample-videos_padel-sample-video-015,117.0,uncertain,0 | 40 | 0 | ?,,0.0,1.000 1.000 1.000 0.000
+data_padel-sample-videos_padel-sample-video-015,118.0,uncertain,0 | 40 | 0 | ?,,0.0,1.000 1.000 1.000 0.000
+data_padel-sample-videos_padel-sample-video-015,119.0,uncertain,0 | 40 | 0 | ?,,0.0,1.000 1.000 1.000 0.000
+data_padel-sample-videos_padel-sample-video-015,120.0,uncertain,0 | 40 | 0 | ?,,0.0,1.000 1.000 1.000 0.000
+data_padel-sample-videos_padel-sample-video-015,259.0,pending,1 | 15 | 1 | 0,,0.996,1.000 0.996 1.000 1.000
+data_padel-sample-videos_padel-sample-video-015,930.0,uncertain,1 | 40 | 5 | ?,,0.0,1.000 1.000 1.000 0.000
+data_padel-sample-videos_padel-sample-video-015,1294.0,pending,3 | 0 | 6 | 15,,1.0,1.000 1.000 1.000 1.000
+data_padel-sample-videos_padel-sample-video-015,1340.0,pending,3 | 30 | 6 | 40,,1.0,1.000 1.000 1.000 1.000
+data_padel-sample-videos_padel-sample-video-015,1341.0,pending,3 | 40 | 6 | 40,,1.0,1.000 1.000 1.000 1.000
+data_padel-sample-videos_padel-sample-video-015,1342.0,pending,3 | 40 | 6 | 15,,0.987,1.000 1.000 1.000 0.987
+data_padel-sample-videos_padel-sample-video-015,1343.0,pending,3 | 40 | 6 | 0,,1.0,1.000 1.000 1.000 1.000
+data_padel-sample-videos_padel-sample-video-015,1462.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-015,1463.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-015,1464.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-015,64.0,event_multi_point,,0 30 0 30,,
+data_padel-sample-videos_padel-sample-video-015,1295.0,event_point_decrease,,3 0 6 30,,

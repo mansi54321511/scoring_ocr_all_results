@@ -1,0 +1,170 @@
+[
+  {
+    "video": "data_padel-sample-videos_padel-sample-video-012.mp4",
+    "roi": [
+      0.875,
+      0.05,
+      0.065,
+      0.11
+    ],
+    "grid": [
+      2,
+      2
+    ],
+    "layout": "p3l"
+  },
+  {
+    "video": "data_padel-sample-videos_padel-sample-video-013.mp4",
+    "roi": [
+      0.875,
+      0.05,
+      0.065,
+      0.11
+    ],
+    "grid": [
+      2,
+      2
+    ],
+    "layout": "p3l"
+  },
+  {
+    "video": "data_padel-sample-videos_padel-sample-video-014.mp4",
+    "roi": [
+      0.875,
+      0.05,
+      0.065,
+      0.11
+    ],
+    "grid": [
+      2,
+      2
+    ],
+    "layout": "p3l"
+  },
+  {
+    "video": "data_padel-sample-videos_padel-sample-video-015.mp4",
+    "roi": [
+      0.875,
+      0.05,
+      0.065,
+      0.11
+    ],
+    "grid": [
+      2,
+      2
+    ],
+    "layout": "p3l"
+  },
+  {
+    "video": "data_padel-sample-videos_padel-sample-video-188.mp4",
+    "roi": [
+      0.23958333333333334,
+      0.06018518518518518,
+      0.078125,
+      0.08703703703703704
+    ],
+    "grid": [
+      2,
+      3
+    ],
+    "layout": "ppl"
+  },
+  {
+    "video": "data_padel-sample-videos_padel-sample-video-189.mp4",
+    "roi": [
+      0.23958333333333334,
+      0.06018518518518518,
+      0.078125,
+      0.08703703703703704
+    ],
+    "grid": [
+      2,
+      3
+    ],
+    "layout": "ppl"
+  },
+  {
+    "video": "data_padel-sample-videos_padel-sample-video-191 (1).mp4",
+    "roi": [
+      0.23958333333333334,
+      0.06018518518518518,
+      0.078125,
+      0.08703703703703704
+    ],
+    "grid": [
+      2,
+      3
+    ],
+    "layout": "ppl"
+  },
+  {
+    "video": "data_padel-sample-videos_padel-sample-video-191.mp4",
+    "roi": [
+      0.23958333333333334,
+      0.06018518518518518,
+      0.078125,
+      0.08703703703703704
+    ],
+    "grid": [
+      2,
+      3
+    ],
+    "layout": "ppl"
+  },
+  {
+    "video": "data_padel-sample-videos_padel-sample-video-192.mp4",
+    "roi": [
+      0.23958333333333334,
+      0.06018518518518518,
+      0.078125,
+      0.08703703703703704
+    ],
+    "grid": [
+      2,
+      3
+    ],
+    "layout": "ppl"
+  },
+  {
+    "video": "data_padel-sample-videos_padel-sample-video-193.mp4",
+    "roi": [
+      0.23958333333333334,
+      0.06018518518518518,
+      0.078125,
+      0.08703703703703704
+    ],
+    "grid": [
+      2,
+      3
+    ],
+    "layout": "ppl"
+  },
+  {
+    "video": "data_padel-sample-videos_padel-sample-video-198.mp4",
+    "roi": [
+      0.23958333333333334,
+      0.06018518518518518,
+      0.078125,
+      0.08703703703703704
+    ],
+    "grid": [
+      2,
+      3
+    ],
+    "layout": "ppl"
+  },
+  {
+    "video": "data_padel-sample-videos_padel-sample-video-199.mp4",
+    "roi": [
+      0.23958333333333334,
+      0.06018518518518518,
+      0.078125,
+      0.08703703703703704
+    ],
+    "grid": [
+      2,
+      3
+    ],
+    "layout": "ppl"
+  }
+]

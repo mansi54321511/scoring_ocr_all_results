@@ -1,0 +1,33 @@
+video_id,t_sec,kind,raw_text,numbers,confidence,cell_confidences
+data_padel-sample-videos_padel-sample-video-192,428.0,pending,3 | 30 | 0 | 30,,0.973,1.000 1.000 1.000 0.973
+data_padel-sample-videos_padel-sample-video-192,474.0,pending,3 | 15 | 1 | 15,,1.0,1.000 1.000 1.000 1.000
+data_padel-sample-videos_padel-sample-video-192,475.0,pending,3 | 15 | 1 | 15,,1.0,1.000 1.000 1.000 1.000
+data_padel-sample-videos_padel-sample-video-192,1106.0,pending,4 | 4 | 4 | 5,,0.828,1.000 1.000 1.000 0.828
+data_padel-sample-videos_padel-sample-video-192,1123.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-192,1124.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-192,1125.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-192,1126.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-192,1127.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-192,1128.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-192,1129.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-192,1130.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-192,1131.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-192,1132.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-192,1133.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-192,1134.0,panel_absent,? | ? | ? | ?,,0.0,0.000 0.000 0.000 0.000
+data_padel-sample-videos_padel-sample-video-192,34.0,event_point_decrease,,0 15 0 30,,
+data_padel-sample-videos_padel-sample-video-192,283.0,event_point_decrease,,2 30 0 0,,
+data_padel-sample-videos_padel-sample-video-192,286.0,event_point_jump,,2 30 0 30,,
+data_padel-sample-videos_padel-sample-video-192,416.0,event_point_jump,,3 40 0 30,,
+data_padel-sample-videos_padel-sample-video-192,429.0,event_point_decrease,,3 30 0 40,,
+data_padel-sample-videos_padel-sample-video-192,913.0,event_special_score,,4 0 4 1,,
+data_padel-sample-videos_padel-sample-video-192,922.0,event_special_score,,4 0 4 0,,
+data_padel-sample-videos_padel-sample-video-192,947.0,event_special_score,,4 1 4 0,,
+data_padel-sample-videos_padel-sample-video-192,973.0,event_special_score,,4 2 4 0,,
+data_padel-sample-videos_padel-sample-video-192,985.0,event_special_score,,4 2 4 1,,
+data_padel-sample-videos_padel-sample-video-192,999.0,event_special_score,,4 3 4 1,,
+data_padel-sample-videos_padel-sample-video-192,1015.0,event_special_score,,4 4 4 1,,
+data_padel-sample-videos_padel-sample-video-192,1036.0,event_special_score,,4 4 4 2,,
+data_padel-sample-videos_padel-sample-video-192,1062.0,event_special_score,,4 4 4 3,,
+data_padel-sample-videos_padel-sample-video-192,1081.0,event_special_score,,4 4 4 4,,
+data_padel-sample-videos_padel-sample-video-192,1108.0,event_special_score,,4 5 4 4,,
